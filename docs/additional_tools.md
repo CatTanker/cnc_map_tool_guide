@@ -180,7 +180,9 @@ This is a largely customisable map generator, capable of making highly detailed 
 ### World Altering Editors's Random Map Generator
 
 <img width="716" height="516" alt="image" src="https://github.com/user-attachments/assets/c6628409-78c1-4c1e-acfd-1e7eceba81d3" />
+
 Release Statement:
+
 ```>
 WAE now includes [as of version 2.0] the original YR random map generator as a C# script. Access it from Tools -> Run Script... -> Generate Random Map.cs. Thanks to tomsons26 and ZivDero for the OpenTS project for the Tiberian Sun RMG code, as well as gibbo101 for his ra2-decomp, from which the YR RMG source code was analyzed.
 
