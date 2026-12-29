@@ -1,5 +1,3 @@
-## Common Tools
-
 ### Map Renderer <br />
 The map renderer is one of the most used tools bar the editor themselves. Written originally by zzattack, Starkku, Metadorius, E1 Elite and numerous other contributors, the tool can render individual and batch-scale maps to genered high quality previews and thumbnails for the CnCNet Client. Also contains other features such as height maps, position markers, debug features, and options to configure it to read from mods, which makes it ideal for most users.
 
@@ -136,7 +134,7 @@ Description: A JavaScript lib developed by Heli, it provides interfaces for jaav
 
 ## Random Map Generation
 
-### Using Vinifera [TS]
+### Using Vinifera [TS]                                                                      
 ![ViniLogo](https://camo.githubusercontent.com/49380bb1b4222c9a4aac077cf2c1d801450f4877d3c7a9091aa4b658413b3cf0/68747470733a2f2f692e696d6775722e636f6d2f7768585a5a4f702e706e67)
 
 
@@ -178,6 +176,19 @@ This is a largely customisable map generator, capable of making highly detailed 
 ![UrbanMapRender](Assets/URBMAP6.jpg)
 [Temperate Islands [Map Download]](Assets/ISLMAP2.map)
 ![IslandsMapRender](Assets/ISLMAP2.jpg)
+
+### WAE's Random Map Generator
+
+<img width="716" height="516" alt="image" src="https://github.com/user-attachments/assets/c6628409-78c1-4c1e-acfd-1e7eceba81d3" />
+
+```>
+WAE now includes [as of version 2.0] the original YR random map generator as a C# script. Access it from Tools -> Run Script... -> Generate Random Map.cs. Thanks to tomsons26 and ZivDero for the OpenTS project for the Tiberian Sun RMG code, as well as gibbo101 for his ra2-decomp, from which the YR RMG source code was analyzed.
+
+The RMG script also allows creating cities and uses a wider selection of civilian buildings than the original Yuri's Revenge RMG did. It also allows generating maps for all theaters, including Lunar.
+```
+This also exists for Tiberian Sun [as of version 1.9.9.2] 
+<img width="708" height="496" alt="image" src="https://github.com/user-attachments/assets/7d851d4a-f98f-4356-b31f-1e0d55f458e5" />
+
 
 ### PTapioK's TS Map Generator (Incomplete)
 
