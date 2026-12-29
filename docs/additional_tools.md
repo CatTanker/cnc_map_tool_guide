@@ -177,10 +177,10 @@ This is a largely customisable map generator, capable of making highly detailed 
 [Temperate Islands [Map Download]](Assets/ISLMAP2.map)
 ![IslandsMapRender](Assets/ISLMAP2.jpg)
 
-### WAE's Random Map Generator
+### World Altering Editors's Random Map Generator
 
 <img width="716" height="516" alt="image" src="https://github.com/user-attachments/assets/c6628409-78c1-4c1e-acfd-1e7eceba81d3" />
-
+Release Statement:
 ```>
 WAE now includes [as of version 2.0] the original YR random map generator as a C# script. Access it from Tools -> Run Script... -> Generate Random Map.cs. Thanks to tomsons26 and ZivDero for the OpenTS project for the Tiberian Sun RMG code, as well as gibbo101 for his ra2-decomp, from which the YR RMG source code was analyzed.
 
@@ -196,8 +196,15 @@ A Work-In-Progress map generator for Tiberian Sun. Can be downloaded on [GitLab]
 
 ![Preview](Assets/tsmapgen.png)
 
-### SoftAllan's YR Symmetrical Map Generator
+### SoftAllan's Symmetrical Map Generator [YR]
 
 An Alpha build capable of making symmetrical maps. Runs from within the map renderer program, and downloadable [here](https://1drv.ms/u/s!Ag5pfVZdgRXjhr5n2_TtHwYfXKGjEw). Limited functionality but mainly does slopes. Map with added cliffs, roads, and buildings by WavePy shown below.
 
 ![DestinyMapPreview](Assets/destiny.png)
+
+### EJ's Random Map Generator [YR]
+
+EJ's custom map generator, available on his [GitHub](https://github.com/11EJDE11/yr-mapgen), makes symmetrical or specifically uneven maps as well as analysing existing ones. Some examples are included below, taken from [here](https://github.com/11EJDE11/yr-mapgen/blob/main/docs/gallery.md) which also contains more examples.
+
+![River4v4](https://github.com/11EJDE11/yr-mapgen/blob/main/docs/images/river-4v4.jpg) 
+![Tactical3v3](https://github.com/11EJDE11/yr-mapgen/blob/main/docs/images/tactical-3v3.jpg)
