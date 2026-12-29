@@ -183,7 +183,7 @@ This is a largely customisable map generator, capable of making highly detailed 
 
 Release Statement:
 
-```>
+```
 WAE now includes [as of version 2.0] the original YR random map generator as a C# script. Access it from Tools -> Run Script... -> Generate Random Map.cs. Thanks to tomsons26 and ZivDero for the OpenTS project for the Tiberian Sun RMG code, as well as gibbo101 for his ra2-decomp, from which the YR RMG source code was analyzed.
 
 The RMG script also allows creating cities and uses a wider selection of civilian buildings than the original Yuri's Revenge RMG did. It also allows generating maps for all theaters, including Lunar.
